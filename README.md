@@ -12,7 +12,7 @@ I'm an undergraduate at the University of Missouri–St. Louis building a founda
 
 ## Featured work
 
-- [Network Security Lab](https://github.com/Elizaveta-mokh/network-security-lab) — introductory local-host network scanning and service analysis using Nmap.
+- [Network Security Lab](https://github.com/veta-lova/network-security-lab) — introductory local-host network scanning and service analysis using Nmap.
 
 ## Python coursework | Fall 2026
 
