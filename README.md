@@ -4,7 +4,7 @@
 
 St. Louis, Missouri | Honors College | Expected graduation: December 2028
 
-[LinkedIn](https://www.linkedin.com/in/elizaveta-samokhvalova-82a222457/)
+[LinkedIn](https://www.linkedin.com/in/veta-lova/)
 
 ## About me
 
